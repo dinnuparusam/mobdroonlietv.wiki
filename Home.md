@@ -1,0 +1,3 @@
+Firstly, this application was developed for Android operating system mobiles. [Mobdro](http://mobdroonlinetv.com/)Unfortunately, this application is not 
+available for iPhone & iPad users. But, I’ve another fantastic alternative for this problem. [Mobdro for Android](http://mobdroonlinetv.com/mobdro-for-android-download-free-app/)l with online video, movie, TV shows streaming you will need apps like Mobdro  for iPhone/iPad. I’m going to list out the best applications. [Mobdro For PC](http://mobdroonlinetv.com/mobdro-for-pc-windows-mac-download-free/) Cinema Box is the app recently released from Playbox HD owners. This application has unique entertaining features like Mobdro. You can get this app for iPhone & iPad from
+ 
